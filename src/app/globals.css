@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-slate-surface text-ink antialiased; font-variant-numeric: tabular-nums; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-signal; }
+}
+@layer components {
+  .btn { @apply inline-flex min-h-11 items-center justify-center rounded-md bg-steel px-4 text-sm font-semibold text-white transition-colors hover:bg-steel-dark disabled:opacity-60; }
+  .btn-quiet { @apply inline-flex min-h-11 items-center justify-center rounded-md border border-slate-line bg-white px-4 text-sm font-medium text-ink hover:bg-slate-surface; }
+  .input { @apply min-h-11 w-full rounded-md border border-slate-line bg-white px-3 text-base text-ink placeholder:text-ink-faint; }
+  .label { @apply mb-1 block text-sm font-medium text-ink-soft; }
+  .field-error { @apply mt-1 text-sm text-danger; }
+  /* Primary action on site: big, high-visibility, readable in sun and with gloves. */
+  .btn-site { @apply inline-flex min-h-14 w-full items-center justify-center rounded-lg bg-hivis px-6 text-lg font-bold text-ink shadow-sm transition-colors hover:bg-hivis-dark disabled:opacity-60; }
+  .panel { @apply rounded-md border border-slate-line bg-white; }
+}
